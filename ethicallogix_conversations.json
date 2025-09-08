@@ -1,0 +1,63 @@
+{
+  "sessions": [
+    {
+      "id": 1,
+      "start_time": "2025-09-07T16:09:30.613701",
+      "messages": [
+        {
+          "role": "human",
+          "content": "hello",
+          "timestamp": "2025-09-07T16:11:48.715286"
+        },
+        {
+          "role": "ai",
+          "content": "Hello! Hasi here, your Ethicallogix AI Assistant. How can I help you today?",
+          "timestamp": "2025-09-07T16:11:48.717277"
+        },
+        {
+          "role": "human",
+          "content": "tell me about langchain",
+          "timestamp": "2025-09-07T16:12:09.249013"
+        },
+        {
+          "role": "ai",
+          "content": "LangChain is a framework designed to simplify the development of applications using large language models (LLMs). Think of it as a toolkit packed with components and tools to help you build intelligent applications powered by AI.\n\nHere's a breakdown of what makes LangChain useful:\n\n   Composability: LangChain allows you to chain together LLMs with other components to create more sophisticated applications. This means you're not just relying on the raw output of an LLM but can augment it with other sources of information, tools, and logic.\n\n   Modularity: The framework is built around modular components, making it easy to customize and extend. You can swap out different LLMs, data connectors, or memory implementations to suit your specific needs.\n\n   Off-the-Shelf Chains: LangChain provides pre-built \"chains,\" which are sequences of calls to LLMs and other utilities. These chains handle common tasks like document summarization, question answering, and chatbot development, saving you time and effort.\n\n   Data-Awareness: LangChain helps you connect LLMs to external data sources. It can load, transform, and query data from various formats and databases, allowing your LLM applications to access real-world information.\n\n   Agentic Capabilities: LangChain enables you to build \"agents\" that can use LLMs to make decisions and take actions in the real world. These agents can use tools, access APIs, and interact with users to accomplish complex tasks.\n\nKey components within LangChain:\n\n   Models: LLMs and chat models that provide the core reasoning capabilities.\n   Prompts: Templates and tools for crafting effective prompts that guide the LLM's behavior.\n   Indexes: Structures for organizing and querying data that your LLM can access.\n   Chains: Sequences of calls to LLMs and other utilities, designed for specific tasks.\n   Memory: Mechanisms for storing and retrieving information from previous interactions, enabling conversational applications.\n   Agents: Systems that use LLMs to make decisions and take actions.\n   Callbacks: Tools for logging, tracing, and monitoring the execution of LangChain applications.\n\nUse Cases:\n\nLangChain is suitable for a wide range of applications, including:\n\n   Chatbots: Building conversational agents that can answer questions, provide information, and assist users.\n   Question Answering: Creating systems that can answer questions based on a knowledge base or document corpus.\n   Summarization: Generating concise summaries of long documents or articles.\n   Data Augmentation: Enhancing the capabilities of LLMs by providing them with access to external data sources.\n   Agentic Systems: Building autonomous agents that can perform tasks in the real world.\n\nImportant note: As with all LLM-based technologies, be mindful of potential issues like bias, misinformation, and security vulnerabilities when developing LangChain applications. Thorough testing and ethical considerations are crucial.",
+          "timestamp": "2025-09-07T16:12:09.251394"
+        }
+      ],
+      "title": "hello",
+      "end_time": "2025-09-07T16:12:19.831204"
+    }
+  ],
+  "current_session": {
+    "id": 2,
+    "start_time": "2025-09-07T16:12:19.831204",
+    "messages": [
+      {
+        "role": "human",
+        "content": "hello what is your name",
+        "timestamp": "2025-09-07T16:12:32.538659"
+      },
+      {
+        "role": "ai",
+        "content": "Hello! My name is Hasi, and I'm an AI assistant created by Ethicallogix. I'm here to help you.",
+        "timestamp": "2025-09-07T16:12:32.540819"
+      },
+      {
+        "role": "human",
+        "content": "bye",
+        "timestamp": "2025-09-07T16:12:42.666020"
+      },
+      {
+        "role": "ai",
+        "content": "Goodbye! It was a pleasure assisting you. Feel free to reach out if you need anything else in the future.",
+        "timestamp": "2025-09-07T16:12:42.666020"
+      }
+    ],
+    "title": "hello what is your name"
+  },
+  "statistics": {
+    "total_sessions": 1,
+    "total_messages": 8
+  }
+}
